@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/0929-unique-email-addresses) |
 | [1096-brace-expansion-ii](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1370-increasing-decreasing-string](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1370-increasing-decreasing-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/Raajj-Kumar-Sah/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
